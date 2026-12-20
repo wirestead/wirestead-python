@@ -2,6 +2,15 @@
 
 All notable changes to Wirestead Python are documented in this file.
 
+## 0.10.3 - Unreleased
+
+### Changed
+
+- Bind to core v0.10.3, a build and packaging release: it configures against
+  Boost 1.89+ (wirestead#739) and requires GCC 11+, Clang 15+ or MSVC 2022,
+  which the core already needed in practice (wirestead#737). No Python API
+  changes.
+
 ## 0.10.2 - 2026-11-21
 
 ### Changed
